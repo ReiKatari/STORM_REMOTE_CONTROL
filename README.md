@@ -64,13 +64,13 @@
 
 <div>
 
-**Leistungsstarke Windows-Software fuer sicheren Fernzugriff, Desktop-Steuerung und Dateiaustausch ueber direkte P2P-Verbindungen.**
+**Leistungsstarke Windows-Software für sicheren Fernzugriff, Desktop-Steuerung und Dateiaustausch über direkte P2P-Verbindungen.**
 
 - Hochaufloesender Remote-Desktop-Stream mit bis zu 144 FPS, adaptiver Bitrate und Kachel-JPEG-Deltakompression.
-- Zweifenster-Dateimanager fuer schnelle Uebertragung und Verwaltung von Dateien mit Tastenkuerzel-Unterstuetzung.
-- Ende-zu-Ende-Verschluesselung per AES-256-GCM, ECDH P-256 Schluesselaustausch und HMAC-SHA256 Authentifizierung.
+- Zweifenster-Dateimanager für schnelle Übertragung und Verwaltung von Dateien mit Tastenkürzel-Unterstützung.
+- Ende-zu-Ende-Verschlüsselung per AES-256-GCM, ECDH P-256 Schluesselaustausch und HMAC-SHA256 Authentifizierung.
 - Integrierter sicherer Chat, Echtzeit-Zwischenablagesynchronisation und Weiterleitung von Systemkombinationen wie Ctrl+Alt+Del.
-- Dreidimensionale WinUI 3 Oberflaeche mit 8 sofort umschaltbaren Designs und 6 Oberflaechensprachen.
+- Dreidimensionale WinUI 3 Oberfläche mit 8 sofort umschaltbaren Designs und 6 Oberflaechensprachen.
 
 Laden Sie *Setup.exe oder das portable *.zip Archiv aus Releases herunter, starten Sie die App und teilen Sie Ihre 9-stellige ID zur Verbindung.
 
